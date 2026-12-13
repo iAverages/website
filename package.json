@@ -9,7 +9,7 @@
 		"start": "vite start"
 	},
 	"dependencies": {
-		"@kobalte/core": "0.13.15",
+		"@kobalte/core": "2.1.0",
 		"@octokit/rest": "22.0.1",
 		"@solid-primitives/intersection-observer": "2.2.7",
 		"@tailwindcss/vite": "4.3.5",

@@ -26,7 +26,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.12",
-		"@cloudflare/vite-plugin": "1.72.4",
+		"@cloudflare/vite-plugin": "2.2.3",
 		"@iconify-json/lucide": "1.2.171",
 		"@types/node": "25.9.13",
 		"@typescript/native-preview": "7.0.0-dev.20260707.2",
